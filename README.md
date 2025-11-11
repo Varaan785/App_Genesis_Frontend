@@ -28,3 +28,4 @@ npx degit reduxjs/redux-templates/packages/vite-template-redux my-app
 
 
 /* # App_Genesis_Frontend
+# App_Genesis_Frontend
