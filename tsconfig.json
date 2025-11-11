@@ -1,0 +1,48 @@
+//uhrsprng->  {
+//uhrsprng->    "compilerOptions": {
+//uhrsprng->      "target": "ESNext",
+//uhrsprng->      "module": "ESNext",
+//uhrsprng->      "lib": ["DOM", "ESNext"],
+//uhrsprng->      "moduleResolution": "Node",
+//uhrsprng->      "strict": true,
+//uhrsprng->      "esModuleInterop": true,
+//uhrsprng->      "skipLibCheck": true,
+//uhrsprng->      "resolveJsonModule": true,
+//uhrsprng->      "types": ["vite/client"],
+//uhrsprng->      "declaration": false,
+//uhrsprng->      "outDir": "./dist",
+//uhrsprng->      "rootDir": "./src"
+//uhrsprng->    },
+//uhrsprng->    "include": [
+//uhrsprng->      "src/**/*.ts",
+//uhrsprng->      "src/**/*.tsx"
+//uhrsprng->    ],
+//uhrsprng->    "exclude": [
+//uhrsprng->      "node_modules",
+//uhrsprng->      "dist",
+//uhrsprng->      "vite.config.ts", // Ausschließen, damit es nicht kompiliert wird
+//uhrsprng->      "*.d.ts"
+//uhrsprng->    ]
+//uhrsprng->  }
+ 
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "types": ["vitest/globals"]
+  },
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
